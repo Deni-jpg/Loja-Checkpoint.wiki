@@ -17,3 +17,8 @@ O projeto foi desenvolvido de forma colaborativa com base em controlo de versão
 ```bash
 pip install -r requirements.txt
 
+### 3. Executar a aplicação
+```bash
+python main.py
+
+
