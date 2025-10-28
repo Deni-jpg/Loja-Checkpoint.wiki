@@ -1,6 +1,6 @@
-## 🕓 Resumo Cronológico do Desenvolvimento
+## 🕓 Resumo do Desenvolvimento
 
-Abaixo está um resumo das principais fases do desenvolvimento, organizado de forma cronológica com base nos commits realizados no repositório.
+Abaixo está um resumo das principais fases do desenvolvimento.
 
 ---
 
