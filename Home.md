@@ -16,10 +16,10 @@ O projeto foi desenvolvido de forma colaborativa com base em controlo de versão
 ### 2. Instalar dependências
 ```bash
 pip install -r requirements.txt
-´´´
+```
 
 ### 3. Executar a aplicação
 ```bash
 python main.py
-
+```
 
