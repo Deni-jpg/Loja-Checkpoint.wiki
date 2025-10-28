@@ -1,4 +1,3 @@
-## 🧱 Estrutura do Código
 
 | Ficheiro / Diretório | Descrição |
 |----------------------|------------|
